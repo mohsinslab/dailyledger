@@ -1,3 +1,4 @@
+
 # DailyLedger 💸
 
 > Track every rupee, effortlessly. — A full-stack expense logger built with React, Express, and SQLite.
@@ -112,3 +113,6 @@ Follows `DESIGN.md` — Wise-inspired:
 - **Typography**: Manrope weight 900 for hero display, Inter for body
 - **Radii**: 24px (`--r-xl`) for all buttons and cards — non-negotiable
 - **Elevation**: Surface contrast (sage canvas → white cards) — no drop shadows
+=======
+# dailyledger
+>>>>>>> 02628523490e12ae0a400cc468404947ce619d88
