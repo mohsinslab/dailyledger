@@ -1,0 +1,275 @@
+/* ── DailyLedger Global Styles — Wise-inspired design system ── */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800;900&family=Inter:wght@400;600&display=swap');
+
+:root {
+  /* Colors */
+  --primary:          #9fe870;
+  --on-primary:       #0e0f0c;
+  --primary-active:   #cdffad;
+  --primary-neutral:  #c5edab;
+  --primary-pale:     #e2f6d5;
+  --ink:              #0e0f0c;
+  --ink-deep:         #163300;
+  --body:             #454745;
+  --mute:             #868685;
+  --canvas:           #ffffff;
+  --canvas-soft:      #e8ebe6;
+  --positive:         #2ead4b;
+  --positive-deep:    #054d28;
+  --warning:          #ffd11a;
+  --warning-deep:     #b86700;
+  --warning-content:  #4a3b1c;
+  --negative:         #d03238;
+  --negative-deep:    #a72027;
+  --negative-darkest: #a7000d;
+  --negative-bg:      #320707;
+  --accent-orange:    #ffc091;
+  --accent-cyan:      #38c8ff;
+
+  /* Typography */
+  --font-display: 'Manrope', system-ui, sans-serif;
+  --font-body:    'Inter', system-ui, sans-serif;
+
+  /* Spacing */
+  --sp-xxs: 2px;
+  --sp-xs:  4px;
+  --sp-sm:  8px;
+  --sp-md:  12px;
+  --sp-lg:  16px;
+  --sp-xl:  24px;
+  --sp-2xl: 32px;
+  --sp-3xl: 48px;
+
+  /* Radii */
+  --r-sm:   8px;
+  --r-md:   12px;
+  --r-lg:   16px;
+  --r-xl:   24px;
+  --r-pill: 9999px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--body);
+  background: var(--canvas-soft);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--ink);
+  font-weight: 900;
+}
+
+a { color: inherit; text-decoration: none; }
+
+button { cursor: pointer; border: none; background: none; font-family: var(--font-body); }
+
+input, select, textarea {
+  font-family: var(--font-body);
+  font-size: 16px;
+  color: var(--ink);
+}
+
+/* ── Utility classes ── */
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-sm);
+  background: var(--primary);
+  color: var(--on-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  padding: var(--sp-md) var(--sp-xl);
+  border-radius: var(--r-xl);
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+  white-space: nowrap;
+}
+.btn-primary:hover  { background: var(--primary-active); }
+.btn-primary:active { transform: scale(0.98); }
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-sm);
+  background: var(--canvas-soft);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  padding: var(--sp-md) var(--sp-xl);
+  border-radius: var(--r-xl);
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+.btn-secondary:hover { background: var(--primary-neutral); }
+
+.btn-tertiary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-sm);
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  padding: var(--sp-md) var(--sp-xl);
+  border-radius: var(--r-xl);
+  border: 1px solid var(--ink);
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+.btn-tertiary:hover { background: var(--canvas-soft); }
+
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: var(--canvas);
+  color: var(--ink);
+  border-radius: var(--r-pill);
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s ease;
+  flex-shrink: 0;
+}
+.btn-icon:hover { background: var(--canvas-soft); }
+.btn-icon.danger:hover { background: #ffe5e5; color: var(--negative); }
+
+.card {
+  background: var(--canvas);
+  border-radius: var(--r-xl);
+  padding: var(--sp-xl);
+}
+
+.card-sage {
+  background: var(--canvas-soft);
+  border-radius: var(--r-xl);
+  padding: var(--sp-xl);
+}
+
+.card-green {
+  background: var(--primary-pale);
+  border-radius: var(--r-xl);
+  padding: var(--sp-xl);
+}
+
+.card-dark {
+  background: var(--ink);
+  color: var(--primary);
+  border-radius: var(--r-xl);
+  padding: var(--sp-xl);
+}
+
+.badge-positive {
+  display: inline-flex;
+  align-items: center;
+  background: var(--primary-pale);
+  color: var(--positive-deep);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  padding: var(--sp-xs) var(--sp-md);
+  border-radius: var(--r-pill);
+}
+
+.badge-negative {
+  display: inline-flex;
+  align-items: center;
+  background: var(--negative-bg);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  padding: var(--sp-xs) var(--sp-md);
+  border-radius: var(--r-pill);
+}
+
+.badge-warning {
+  display: inline-flex;
+  align-items: center;
+  background: var(--warning);
+  color: var(--warning-content);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  padding: var(--sp-xs) var(--sp-md);
+  border-radius: var(--r-pill);
+}
+
+.text-input {
+  width: 100%;
+  background: var(--canvas);
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  padding: var(--sp-md) var(--sp-lg);
+  border-radius: var(--r-md);
+  border: 1px solid var(--ink);
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.text-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(159,232,112,0.25);
+}
+.text-input::placeholder { color: var(--mute); }
+
+.field-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: var(--ink);
+  margin-bottom: var(--sp-sm);
+}
+
+/* ── Animations ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-up  { animation: fadeUp  0.35s ease both; }
+.animate-fade-in  { animation: fadeIn  0.25s ease both; }
+.animate-slide-down { animation: slideDown 0.2s ease both; }
+
+/* ── Responsive helpers ── */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--sp-xl);
+}
+
+@media (max-width: 768px) {
+  .container { padding: 0 var(--sp-lg); }
+}

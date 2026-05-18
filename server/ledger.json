@@ -1,0 +1,56 @@
+{
+  "expenses": [
+    {
+      "id": 1,
+      "date": "2026-05-17",
+      "category": "Food & Dining",
+      "amount": 10,
+      "note": "fruits",
+      "created_at": "2026-05-17T13:33:17.707Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Food & Dining",
+      "color": "#9fe870"
+    },
+    {
+      "id": 2,
+      "name": "Transport",
+      "color": "#38c8ff"
+    },
+    {
+      "id": 3,
+      "name": "Shopping",
+      "color": "#ffc091"
+    },
+    {
+      "id": 4,
+      "name": "Entertainment",
+      "color": "#ffd11a"
+    },
+    {
+      "id": 5,
+      "name": "Health",
+      "color": "#2ead4b"
+    },
+    {
+      "id": 6,
+      "name": "Utilities",
+      "color": "#e8ebe6"
+    },
+    {
+      "id": 7,
+      "name": "Housing",
+      "color": "#c5edab"
+    },
+    {
+      "id": 8,
+      "name": "Other",
+      "color": "#868685"
+    }
+  ],
+  "_nextExpId": 2,
+  "_nextCatId": 9
+}

@@ -1,0 +1,128 @@
+.cats-page {
+  padding: var(--sp-2xl) 0 var(--sp-3xl);
+}
+
+.cats-header {
+  margin-bottom: var(--sp-xl);
+}
+
+.cats-title {
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-weight: 900;
+  color: var(--ink);
+  letter-spacing: -0.5px;
+}
+
+.cats-sub {
+  font-size: 14px;
+  color: var(--mute);
+  margin-top: var(--sp-xs);
+}
+
+.cats-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: var(--sp-lg);
+  align-items: start;
+}
+
+.add-form {}
+
+.form-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--ink);
+  margin-bottom: var(--sp-xl);
+}
+
+.form-error {
+  background: #ffe5e5;
+  color: var(--negative);
+  border-radius: var(--r-md);
+  padding: var(--sp-md) var(--sp-lg);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: var(--sp-lg);
+}
+
+.color-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--sp-sm);
+  margin-top: var(--sp-sm);
+}
+
+.color-swatch {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--r-pill);
+  border: 3px solid transparent;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.color-swatch:hover { transform: scale(1.15); }
+.color-swatch.selected {
+  border-color: var(--ink);
+  transform: scale(1.1);
+}
+
+/* Category list */
+.cats-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-sm);
+}
+
+.cat-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-md);
+  padding: var(--sp-lg) var(--sp-xl);
+}
+
+.cat-color-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: var(--r-pill);
+  flex-shrink: 0;
+}
+
+.cat-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.cat-name  { font-size: 15px; font-weight: 600; color: var(--ink); }
+.cat-count { font-size: 12px; color: var(--mute); }
+
+.cats-empty {
+  color: var(--mute);
+  font-size: 14px;
+}
+
+/* Confirm dialog (shared) */
+.confirm-card {
+  max-width: 360px;
+  width: 100%;
+  text-align: center;
+  padding: var(--sp-2xl);
+}
+.confirm-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 900;
+  margin-bottom: var(--sp-sm);
+}
+.confirm-body { color: var(--mute); font-size: 14px; margin-bottom: var(--sp-xl); }
+.confirm-actions { display: flex; gap: var(--sp-sm); justify-content: center; }
+
+@media (max-width: 768px) {
+  .cats-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .cats-page { padding-bottom: 100px; }
+}
